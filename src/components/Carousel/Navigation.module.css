@@ -1,0 +1,25 @@
+.left,
+.right {
+  position: absolute;
+  top: 40%;
+  z-index: 10;
+  background-color: var(--color-black);
+  border-radius: 50%;
+  border: 1px solid var(--color-primary);
+  padding: 10px;
+  cursor: pointer;
+}
+
+/* FORCE SVG COLOR */
+.left img,
+.right img {
+  filter: invert(1);
+}
+
+.left {
+  left: -20px;
+}
+
+.right {
+  right: -20px;
+}

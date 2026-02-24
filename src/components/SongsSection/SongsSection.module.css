@@ -1,0 +1,24 @@
+.MuiTab-root {
+  color: var(--color-white);
+  text-transform: none;
+}
+
+.Mui-selected {
+  color: var(--color-primary);
+}
+
+
+/* ---------- Responsive Tabs ---------- */
+
+.MuiTabs-root {
+  overflow-x: auto;
+}
+
+.MuiTabs-flexContainer {
+  flex-wrap: nowrap;
+}
+
+/* Hide scrollbar but keep scroll */
+.MuiTabs-root::-webkit-scrollbar {
+  display: none;
+}

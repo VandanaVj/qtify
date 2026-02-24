@@ -1,0 +1,72 @@
+.card {
+  width: 159px;
+  background-color: var(--color-black);
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  transition: transform 0.2s ease-in-out;
+}
+
+.imageWrapper {
+  width: 100%;
+  height: 170px;
+}
+
+.imageWrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cardFooter {
+  padding: 8px;
+}
+
+.chip {
+  margin-bottom: 6px;
+  background-color: var(--color-black) !important;
+  color: var(--color-white) !important;
+  border: 1px solid var(--color-primary);
+  font-size: 10px;
+}
+
+.title {
+  font-size: 14px;
+}
+
+
+.toggle {
+  cursor: pointer;
+}
+
+
+
+
+@media (max-width: 768px) {
+  .card {
+    width: 140px;
+  }
+
+  .imageWrapper {
+    height: 150px;
+  }
+
+  .title {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    width: 130px;
+  }
+
+  .imageWrapper {
+    height: 130px;
+  }
+}

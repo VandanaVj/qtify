@@ -1,0 +1,19 @@
+.left,
+.right {
+  position: absolute;
+  top: 40%;
+  z-index: 10;
+  background-color: var(--color-black);
+  border-radius: 50%;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.left {
+  left: -20px;
+}
+
+.right {
+  right: -20px;
+}

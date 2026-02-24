@@ -1,0 +1,99 @@
+.navbar {
+  height: 74px;
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background-color: rgb(4, 95, 4);
+  padding : 20px;
+}
+
+
+.logoWrapper {
+  display: flex;
+  align-items: center;
+
+  margin-left: 18px;   
+}
+
+
+.logoWrapper img {
+  display: block;
+  margin-top: 0px;     
+}
+
+/* ---------- Responsive Navbar ---------- */
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 12px;
+    gap: 12px;
+  }
+
+  /* Shrink logo slightly */
+  .logoWrapper img {
+    width: 52px;
+  }
+
+  /* Search should shrink */
+  .navbar input {
+    max-width: 180px;
+  }
+
+  /* Hide feedback button on small screens */
+  .navbar button {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar input {
+    max-width: 140px;
+  }
+}
+
+
+.logoWrapper {
+  flex-shrink: 0; 
+}
+
+.navbar input {
+  flex: 1;
+  min-width: 180px;
+  max-width: 520px;
+}
+
+.navbar button {
+  flex-shrink: 0;
+}
+
+@media (max-width: 900px) {
+  .navbar {
+    gap: 12px;
+  }
+
+  .navbar input {
+    max-width: 320px;
+  }
+
+  .navbar button {
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+}
+@media (max-width: 600px) {
+  .navbar {
+    padding: 10px;
+  }
+
+  .navbar input {
+    min-width: 140px;
+    max-width: 200px;
+  }
+
+  .navbar button {
+    display: none;
+  }
+}
